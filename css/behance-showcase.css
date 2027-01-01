@@ -1,0 +1,27 @@
+.behance-feature{margin: 1.3rem 0 3rem; color:#25242a; font-family:inherit}
+.behance-heading{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:0 0 1.1rem}
+.behance-heading h3{font-size:clamp(1.65rem,3.4vw,2.9rem);font-weight:800;margin:.25rem 0 .45rem;color:#25242a;letter-spacing:-.035em}
+.behance-heading p{font-size:1rem;line-height:1.5;margin:0;color:#62616b}
+.behance-eyebrow{font-size:.79rem;font-weight:800;letter-spacing:.14em;color:#e83f52}
+.behance-mark{display:grid;place-items:center;background:#1769ff;color:#fff;border-radius:18px;width:70px;height:70px;font-size:2.1rem;font-weight:800;flex-shrink:0}
+.behance-frame{overflow:hidden;border-radius:18px;background:#15161a;box-shadow:0 20px 42px rgba(25,20,25,.18)}
+.behance-visual{position:relative;display:block;overflow:hidden;aspect-ratio:16/9;background:#17181d;isolation:isolate}
+.behance-visual img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .65s cubic-bezier(.2,.65,.3,1),opacity .22s ease;transform:scale(1)}
+.behance-visual:hover img,.behance-visual:focus-visible img{transform:scale(1.035)}
+.behance-visual.is-changing img{opacity:.16;transform:scale(.99)}
+.behance-scrim{pointer-events:none;position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(10,10,14,.89))}
+.behance-overlay{position:absolute;bottom:0;left:0;right:0;padding:clamp(.9rem,3vw,2.5rem);display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;color:#fff}
+.behance-overlay>span{font-size:clamp(.85rem,1.5vw,1.1rem);font-weight:600;text-shadow:0 1px 5px #000}
+.behance-overlay strong{display:inline-flex;align-items:center;gap:.65rem;padding:.85rem 1.1rem;background:#fff;border-radius:7px;font-size:clamp(.9rem,1.6vw,1.15rem);color:#1c1d22;box-shadow:0 6px 18px #0004;transition:background .25s,color .25s,transform .25s}
+.behance-visual:hover strong,.behance-visual:focus-visible strong{background:#1769ff;color:#fff;transform:translateY(-3px)}
+.behance-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#3b3c45;border-top:1px solid #383840}
+.behance-choice{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:62px;padding:10px 7px;border:0;background:#1f2026;color:#eee;cursor:pointer;font-size:clamp(.77rem,1.35vw,.98rem);font-weight:650;transition:background .2s ease,color .2s}
+.behance-choice[aria-pressed="true"]{background:#eee;color:#17181d;box-shadow:inset 0 -4px #1769ff}
+.behance-choice:hover{background:#373a45;color:#fff}
+.behance-choice[aria-pressed="true"]:hover{background:#eee;color:#17181d}
+.behance-number{font-size:.75rem;opacity:.6}
+.behance-note{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#c8c8d0;font-size:.85rem;padding:14px 20px}
+.behance-note a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.behance-visual:focus-visible,.behance-choice:focus-visible,.behance-note a:focus-visible{outline:3px solid #68a5ff;outline-offset:-3px}
+@media(max-width:620px){.behance-feature{margin:.8rem 0 2rem}.behance-mark{width:51px;height:51px;font-size:1.5rem;border-radius:12px}.behance-heading{align-items:flex-start}.behance-visual{aspect-ratio:4/3}.behance-number{display:none}.behance-choice{min-height:54px}.behance-note{flex-wrap:wrap;padding:12px;font-size:.8rem}.behance-overlay{gap:.35rem}.behance-overlay strong{padding:.55rem .85rem}}
+@media(prefers-reduced-motion:reduce){.behance-visual img,.behance-overlay strong,.behance-choice{transition:none!important;transform:none!important}.behance-visual.is-changing img{opacity:1}}

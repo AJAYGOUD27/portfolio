@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body><div style="position:relative;z-index:100000;background:#182031;color:white;padding:9px 14px;text-align:center;font:13px Arial,sans-serif"><a href="../../index.html#portfolio" style="color:#fff;font-weight:bold">AJ AK Portfolio</a> · Design study / template demo. No real bookings, purchases or login.</div>
+    <section class="back">
+      <form autocomplete="off">
+        <div class="container">
+          <div class="logo"></div>
+          <div class="title">LOOM</div>
+          <div class="inputs">
+            <label>EMAIL</label>
+            <input type="email" placeholder="example@mail.com" id="email" />
+            <p id="emailError" class="error-message"></p>
+            <label>PASSWORD</label>
+            <input
+              type="password"
+              placeholder="Min 6 characters long"
+              id="password"
+            />
+            <p id="passwordError" class="error-message"></p>
+            <button type="submit">LOGIN</button>
+          </div>
+        </div>
+      </form>
+    </section>
+    <script src="js/script.js"></script>
+  <script>document.addEventListener("submit",function(e){e.preventDefault();e.stopImmediatePropagation();alert("This is a design demo. No data is submitted.");},true);</script></body>
+</html>
